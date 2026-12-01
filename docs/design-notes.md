@@ -12,7 +12,7 @@ A summary of the main product, sound and interface decisions behind Nemucha 1.0.
 
 - Two controls only, and nothing else a host can automate.
 - **Mood:** 0–100%, default 50%. Vertical or horizontal drag, Shift for fine drag, the scroll wheel, arrow keys, double-click to reset to 50%. It glides over 30 ms.
-- **Chaos:** an on/off switch. The button travels down when it's on and the LED lights; off, the LED is a hollow ring.
+- **Chaos:** an on/off button. It travels down when it's on and the LED lights; off, the LED is a hollow ring.
 - The default Mood is 50%, the same as BigCity's knob.
 
 ## Sound
@@ -35,7 +35,7 @@ A summary of the main product, sound and interface decisions behind Nemucha 1.0.
 - Awake, it has three faces by Mood: calm below 33%, restless, and furious from 66%. Calm blinks every 3.2 s.
 - While a loop plays it glitches: rows jitter by one cell; with Chaos, by two, with scattered noise pixels in the Chaos color.
 - While a pitched-up loop plays it sings: the eyes become ^ ^, the mouth opens to an O, a pixel note floats up beside the head and the body bobs smoothly.
-- With Chaos on, the creature takes its evolved form. Switching Chaos plays a 700 ms flicker between the two forms.
+- With Chaos on, the creature takes its evolved form. Turning Chaos on or off plays a 700 ms flicker between the two forms.
 - Every state shows for at least 300 ms, so a short loop still reads; Chaos changes show at once. The screen never flashes or inverts as a whole.
 
 ## Performance

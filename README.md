@@ -1,6 +1,8 @@
 # Nemucha
 
-Nemucha (model NM-01) is a stutter and overdrive plugin for macOS, VST3 and AU, by sunshower audio. It catches pieces of your playing and sings them back like a cheap 90s sampler running through a cranked amp. One knob, Mood, sets how often it stutters, how hard it drives and how much of the amp's tone comes in. One switch, Chaos, makes the loops shorter: some play backwards, all are decimated, and the ones that aren't pitched up drift in pitch as they repeat. A pixel creature on the LCD shows what the sound is doing: calm, restless or furious with Mood, glitching while a loop plays, singing when a loop is pitched up, asleep when the input goes quiet, and evolved while Chaos is on.
+Nemucha (model NM-01) is a stutter and overdrive plugin for macOS, VST3 and AU, by sunshower audio. It catches pieces of your playing and sings them back like a cheap 90s sampler running through a cranked amp.
+
+One knob, Mood, sets how often it stutters, how hard it drives and how much of the amp's tone comes in. One button, Chaos, makes the loops last longer and sound crunchier: some play backwards, all are decimated, and the ones that aren't pitched up drift in pitch as they repeat. A pixel creature on the LCD shows what the sound is doing: calm, restless or furious with Mood, glitching while a loop plays, singing when a loop is pitched up, asleep when the input goes quiet, and evolved while Chaos is on.
 
 1.0.0 · VST3 and AU · Apple silicon and Intel · macOS 12 or later
 
@@ -32,7 +34,7 @@ Last benchmark: 2026-11-30, an M4 Max (not an M1). Audio is one instance process
 | UI, editor open while playing | 1.7–2.4% (five of six runs; one read 3.8%) |
 | UI, editor open with no input | 1.2–2.4% |
 
-TODO(copy): the M3 beta tester's 9-track report.
+A beta tester ran Nemucha on 9 tracks on an M3 with no CPU issues.
 
 ## How it's built
 
